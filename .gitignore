@@ -1,0 +1,428 @@
+# Dependency directories
+node_modules/
+bower_components/
+
+# Production builds
+/dist
+/build
+/out
+/public/bundle.js
+/public/bundle.js.map
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage/
+lib-cov/
+
+# Temporary folders
+tmp/
+temp/
+.tm_history
+
+# System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+iTunes Music Library.xml
+Icon?
+VolumeIcon.icns
+
+# Editor files
+*.orig
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.db
+*.db-journal
+instance/
+.webassets-cache
+.scrapy
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+.recommenders
+
+# C#
+bin/
+obj/
+out/
+AppPackages/
+BundleArtifacts/
+
+# Ruby
+*.gem
+*.rbc
+coverage/
+InstalledFiles
+pkg/
+spec/reports/
+spec/examples.txt
+test/tmp/
+test/version_tmp/
+tmp/
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+vendor/
+
+# Compiled dynamic libraries
+*.dylib
+*.dll
+*.so
+
+# Local configuration files
+.settings/
+config/
+local.properties
+.project
+.classpath
+.c9/
+*.launch
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local/
+node_modules/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+ehthumbs.db
+Thumbs.db
+
+# Various IDEs
+.vs/
+.vscode/
+.idea/
+*.tmproj
+*.sublime-project
+*.sublime-workspace
+*.iml
+*.iws
+*.ipr
+*.idea/
+nbproject/
+nbbuild/
+dist/
+build/
+genfiles/
+partest/
+target/
+.gradle/
+build/
+!gradle.properties
+*.orig
+*.rej
+*.swp
+*.swo
+*~
+
+# Vim
+.netrwhist
+swap/
+*.un~
+Session.vim
+.netrwbookmarks
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local/
+.settings/
+.loadpath
+.recommenders
+
+# Visual Studio Code
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# IntelliJ IDEA
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# Code::Blocks
+*.depend
+*.layout
+*.cbp
+
+# Dev-C++
+*.dev
+
+# Qt Creator
+*.pro.user
+*.pro.user.*
+*.moc
+*.moc.cpp
+*.qm
+
+# CLion
+cmake-build-*/
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+
+# Komodo
+*.komodoproject
+.komodotools
+
+# CodeLite
+*.user
+*.sln
+*.layout
+
+# Cloud9
+.c9revisions/
+.c9projectsettings/
+
+# Android Studio
+*.iml
+*.ipr
+*.iws
+.idea/
+.gradle/
+local.properties
+captures/
+.externalToolBuilders/
+*.ap_
+*.dex
+*.class
+*.keystore
+*.db
+
+# Xcode
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.userx
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM/
+
+# Linux
+*~
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.com.apple.timemachine.supported
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Backup files
+*.bak
+*.BAK
+*~
+
+# Temporary files
+*.tmp
+*.temp
+.tmp
+.temp
+
+# Cache directories
+.cache/
+node_modules/.cache/
+.pnp-cache/
+
+# Lock files
+.yarn-integrity
+.yarn-metadata.json
+.yarn/
+.pnp.js
+
+# Docker
+.dockerignore
+docker-compose*.yaml
+docker-compose*.yml
+
+# Browsers
+*.css.map
+*.js.map
+
+# Database
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Secrets
+secrets/
+secret/
+*.key
+*.pem
+*.crt
+*.cert
+*.p12
+*.jks
+*.truststore
+*.pfx
+
+# Personal files
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.zip
+*.rar
+*.tar
+*.gz
+*.7z
+
+# Images (unless specifically needed in repo)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.svg
+*.ico
+
+# Videos
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv
+*.mkv
+
+# Audio
+*.mp3
+*.wav
+*.flac
+*.aac
+*.ogg
+*.m4a
+
+# Large files
+*.iso
+*.dmg
+*.vmdk
+*.ova
+*.bin
+*.img
